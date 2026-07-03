@@ -1,0 +1,19 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# .NET
+bin/
+obj/
+*.user
+
+# Environment / secrets
+.env
+appsettings.Development.json
+appsettings.Local.json
+
+# OS / Editor
+.vs/
+.vscode/
+.DS_Store
